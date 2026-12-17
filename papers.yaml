@@ -1,0 +1,42 @@
+# Single source of truth. Edit this file, then run: python3 scripts/build.py
+# Fields: title, authors, venue, year, url, note (your 1-line take), tags (optional)
+
+sections:
+  - name: Cellular Security (4G/5G)
+    papers:
+      - title: "A Formal Analysis of 5G Authentication"
+        authors: "D. Basin, J. Dreier, L. Hirschi, S. Radomirović, R. Sasse, V. Stettler"
+        venue: "ACM CCS"
+        year: 2018
+        url: "https://arxiv.org/abs/1806.10360"
+        note: "Tamarin model of 5G-AKA; the reference point for protocol-level 5G security."
+      - title: "LTEInspector: A Systematic Approach for Adversarial Testing of 4G LTE"
+        authors: "S. R. Hussain, O. Chowdhury, S. Mehnaz, E. Bertino"
+        venue: "NDSS"
+        year: 2018
+        url: "https://www.ndss-symposium.org/ndss-paper/lteinspector-a-systematic-approach-for-adversarial-testing-of-4g-lte/"
+        note: "Model checking + crypto verification to find attacks in NAS/RRC procedures."
+      - title: "Breaking LTE on Layer Two"
+        authors: "D. Rupprecht, K. Kohls, T. Holz, C. Pöpper"
+        venue: "IEEE S&P"
+        year: 2019
+        url: "https://alter-attack.net/"
+        note: "aLTEr: no integrity protection on user plane => DNS redirection."
+
+  - name: Open RAN & Testbeds
+    papers:
+      - title: "OpenAirInterface: A Flexible Platform for 5G Research"
+        authors: "N. Nikaein, M. K. Marina, S. Manickam, A. Dawson, R. Knopp, C. Bonnet"
+        venue: "ACM SIGCOMM CCR"
+        year: 2014
+        url: "https://dl.acm.org/doi/10.1145/2677046.2677053"
+        note: "The platform most of my experiments run on."
+
+  - name: Foundations
+    papers:
+      - title: "A Mathematical Theory of Communication"
+        authors: "C. E. Shannon"
+        venue: "Bell System Technical Journal"
+        year: 1948
+        url: "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf"
+        note: "Where it all starts."
