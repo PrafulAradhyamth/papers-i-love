@@ -32,6 +32,81 @@ sections:
         url: "https://dl.acm.org/doi/10.1145/2677046.2677053"
         note: "The platform most of my experiments run on."
 
+  - name: AI-RAN & GPU Sharing
+    papers:
+      - title: "Concordia: Teaching the 5G vRAN to Share Compute"
+        authors: "X. Foukas, B. Radunović"
+        venue: "ACM SIGCOMM"
+        year: 2021
+        url: "https://doi.org/10.1145/3452296.3472894"
+        note: "Deadline scheduler that co-locates vRAN with general workloads; reclaims >70% idle CPU at 99.999% reliability."
+      - title: "Taking 5G RAN Analytics and Control to a New Level"
+        authors: "X. Foukas, B. Radunović, M. Balkwill, Z. Lai"
+        venue: "ACM MobiCom"
+        year: 2023
+        url: "https://doi.org/10.1145/3570361.3592493"
+        note: "Janus: verified eBPF codelets inline in RAN functions; the jBPF base that RANScope builds on."
+      - title: "AI-RAN: Transforming RAN with AI-Driven Computing Infrastructure"
+        authors: "L. Kundu, X. Lin, R. Gadiyar, J. Lacasse, S. Chowdhury"
+        venue: "IEEE Communications Magazine"
+        year: 2025
+        url: "https://doi.org/10.1109/MCOM.001.2500018"
+        note: "Defines AI-for-RAN, AI-on-RAN and AI-and-RAN; the taxonomy behind the AI-and-RAN setting."
+      - title: "YinYangRAN: Resource Multiplexing in GPU-Accelerated Virtualized RANs"
+        authors: "L. Lo Schiavo, J. A. Ayala-Romero, A. Garcia-Saavedra, M. Fiore, X. Costa-Perez"
+        venue: "IEEE INFOCOM"
+        year: 2024
+        url: "https://doi.org/10.1109/INFOCOM52122.2024.10621380"
+        note: "Shows naive GPU sharing breaks 5G PHY; O-RAN GPU allocation gives >50% higher processing reliability."
+      - title: "CloudRIC: Open Radio Access Network (O-RAN) Virtualization with Shared Heterogeneous Computing"
+        authors: "L. Lo Schiavo, G. Garcia-Aviles, A. Garcia-Saavedra, M. Gramaglia, M. Fiore, A. Banchs, et al."
+        venue: "ACM MobiCom"
+        year: 2024
+        url: "https://doi.org/10.1145/3636534.3649381"
+        note: "Pools heterogeneous accelerators across DUs; 3x energy and 15x cost efficiency at 99.999% reliability."
+      - title: "Pivot Tracing: Dynamic Causal Monitoring for Distributed Systems"
+        authors: "J. Mace, R. Roelke, R. Fonseca"
+        venue: "ACM SOSP"
+        year: 2015
+        url: "https://doi.org/10.1145/2815400.2815415"
+        note: "Happened-before join for request-centric tracing; the idea behind RANScope's per-request token."
+      - title: "The OCUDU dApp Platform: An Open Runtime and E3 Interface for Real-Time AI-RAN"
+        authors: "T. O'Shea, M. Pennybacker, A. Kharchenko"
+        venue: "arXiv"
+        year: 2026
+        url: "https://arxiv.org/abs/2609.07843"
+        note: "Signed apps inside the DU in three timing classes, incl. never-blocking observers; runs on a GB10 gNB."
+      - title: "GPU-Resident CUDA Acceleration for OCUDU 5G PHY and O-RAN Fronthaul: Architecture and Preliminary Performance"
+        authors: "M. Pennybacker, W. Liu, A. Kharchenko, T. O'Shea"
+        venue: "arXiv"
+        year: 2026
+        url: "https://arxiv.org/abs/2608.04338"
+        note: "CUDA backend for OCUDU on DGX Spark/GB10; up to 10.3x PUSCH speedup with data kept on the GPU."
+      - title: "DecodeX: Exploring and Benchmarking of LDPC Decoding Across CPU, GPU, and ASIC Platforms"
+        authors: "Z. Qi, Y. Yao, Y. Li, C. Tung, J. Zheng, D. Zhuo, et al."
+        venue: "ACM HotMobile"
+        year: 2026
+        url: "https://doi.org/10.1145/3789514.3792034"
+        note: "LDPC decoder benchmark across CPU, GPU and ASIC; gains hinge on data movement and granularity."
+      - title: "Orion: Interference-aware, Fine-grained GPU Sharing for ML Applications"
+        authors: "F. Strati, X. Ma, A. Klimovic"
+        venue: "ACM EuroSys"
+        year: 2024
+        url: "https://doi.org/10.1145/3627703.3629578"
+        note: "Operator-level GPU scheduling that limits interference between co-located DNN jobs."
+      - title: "Weaver: A System for AI-RAN Compute Sharing with Foundation Model Training"
+        authors: "L. Xue, T. Wang, X. Z. Khooi, J. Yang, D. Mahendiran, Y. Xia, et al."
+        venue: "arXiv"
+        year: 2026
+        url: "https://arxiv.org/abs/2609.35276"
+        note: "Finds 40-85% of AI-RAN GPU capacity idle and trains foundation models in it, RAN first."
+      - title: "Beaver: Elastic GPU Sharing between ML and Latency-Critical vRAN Workloads"
+        authors: "Y. Yao, Z. Qi, J. Zheng, C. Tung, D. Zhuo, T. Chen"
+        venue: "arXiv"
+        year: 2026
+        url: "https://arxiv.org/abs/2610.02522"
+        note: "Per-slot SM repartitioning keeps vRAN p99.9 under a 1.5 ms uplink deadline, also on GB10."
+
   - name: Foundations
     papers:
       - title: "A Mathematical Theory of Communication"
