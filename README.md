@@ -12,7 +12,7 @@ Inspired by [papers-we-love](https://github.com/papers-we-love/papers-we-love).
 
 - [Cellular Security (4G/5G)](#cellular-security-4g5g) (3)
 - [Open RAN & Testbeds](#open-ran--testbeds) (1)
-- [AI-RAN & GPU Sharing](#ai-ran--gpu-sharing) (12)
+- [AI-RAN & GPU Sharing](#ai-ran--gpu-sharing) (13)
 - [Foundations](#foundations) (1)
 
 ## Cellular Security (4G/5G)
@@ -55,6 +55,8 @@ Inspired by [papers-we-love](https://github.com/papers-we-love/papers-we-love).
   > Deadline scheduler that co-locates vRAN with general workloads; reclaims >70% idle CPU at 99.999% reliability.
 - [Pivot Tracing: Dynamic Causal Monitoring for Distributed Systems](https://doi.org/10.1145/2815400.2815415) — J. Mace, R. Roelke, R. Fonseca. *ACM SOSP 2015*
   > Happened-before join for request-centric tracing; the idea behind RANScope's per-request token.
+- [Open Versus Closed: A Cautionary Tale](https://www.usenix.org/conference/nsdi-06/open-versus-closed-cautionary-tale) — B. Schroeder, A. Wierman, M. Harchol-Balter. *USENIX NSDI 2006*
+  > Open and closed load generators give very different response times; RANScope uses open-loop AI arrivals because of it.
 
 ## Foundations
 
@@ -62,4 +64,4 @@ Inspired by [papers-we-love](https://github.com/papers-we-love/papers-we-love).
   > Where it all starts.
 
 ---
-*17 papers. Generated from `papers.yaml` — do not edit README.md by hand.*
+*18 papers. Generated from `papers.yaml` — do not edit README.md by hand.*

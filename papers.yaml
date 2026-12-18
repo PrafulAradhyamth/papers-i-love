@@ -106,6 +106,12 @@ sections:
         year: 2026
         url: "https://arxiv.org/abs/2610.02522"
         note: "Per-slot SM repartitioning keeps vRAN p99.9 under a 1.5 ms uplink deadline, also on GB10."
+      - title: "Open Versus Closed: A Cautionary Tale"
+        authors: "B. Schroeder, A. Wierman, M. Harchol-Balter"
+        venue: "USENIX NSDI"
+        year: 2006
+        url: "https://www.usenix.org/conference/nsdi-06/open-versus-closed-cautionary-tale"
+        note: "Open and closed load generators give very different response times; RANScope uses open-loop AI arrivals because of it."
 
   - name: Foundations
     papers:
